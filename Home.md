@@ -1,4 +1,4 @@
-Bem vindos ao assistente de execução do Coolest chat.
+Bem vindos ao assistente de execução do Take Coolest Chat.
 
 * Veja o [README.md](https://github.com/EricJangola/chat/blob/main/README.md) para uma visão geral do projeto.
 
